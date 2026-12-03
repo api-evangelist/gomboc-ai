@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gomboc AI is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Gomboc AI offers an AI Code Security Assistant (ACSA) that automates remediation of infrastructure‑as‑code (IaC) misconfigurations. The service integrates with existing scanners and development workflows to deliver deterministic, production‑ready code fixes for security and platform engineering teams. It creates reusable remediation policies that can be applied across repositories and pipelines at near‑zero token cost.
+
+**Areas:** AI Code Security · IaC Remediation · Platform Engineering · Security Teams · DevOps · Cloud Security
+
+## Gomboc AI on APIs.io
+
+Everything profiled for Gomboc AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gomboc-ai/](https://apis.io/providers/gomboc-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Gomboc AI API](https://apis.io/apis/gomboc-ai/gomboc-ai-api/) — API reference for Gomboc AI, documented at the company website.
+- [Gomboc AI core API](https://apis.io/apis/gomboc-ai/core-api/) — Gomboc AI core API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own document.
+- [Gomboc AI orl API](https://apis.io/apis/gomboc-ai/orl-api/) — Gomboc AI orl API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own document.
+- [Gomboc AI policy management API](https://apis.io/apis/gomboc-ai/policy-management-api/) — Gomboc AI policy management API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (11)
+
+The data models the API reads and writes.
+
+- [GetApiV1ClassificationsSearchResponse](https://apis.io/schemas/gomboc-ai/gomboc-ai-get-api-v1-classifications-search-response/)
+- [GetApiV1RulesSearchResponse](https://apis.io/schemas/gomboc-ai/gomboc-ai-get-api-v1-rules-search-response/)
+- [PostApiV1ChannelsBatchCreateRequest](https://apis.io/schemas/gomboc-ai/gomboc-ai-post-api-v1-channels-batch-create-request/)
+- [PostApiV1ChannelsBatchUpsertRequest](https://apis.io/schemas/gomboc-ai/gomboc-ai-post-api-v1-channels-batch-upsert-request/)
+- [PostApiV1ChannelsCreateRequest](https://apis.io/schemas/gomboc-ai/gomboc-ai-post-api-v1-channels-create-request/)
+- [PostApiV1ClassificationsCreateRequest](https://apis.io/schemas/gomboc-ai/gomboc-ai-post-api-v1-classifications-create-request/)
+- [PostApiV1RulesCreateRequest](https://apis.io/schemas/gomboc-ai/gomboc-ai-post-api-v1-rules-create-request/)
+- [PostGraphqlRequest](https://apis.io/schemas/gomboc-ai/gomboc-ai-post-graphql-request/)
+- [PutApiV1ChannelsUpdateRequest](https://apis.io/schemas/gomboc-ai/gomboc-ai-put-api-v1-channels-update-request/)
+- [PutApiV1ClassificationsUpdateRequest](https://apis.io/schemas/gomboc-ai/gomboc-ai-put-api-v1-classifications-update-request/)
+- [PutApiV1RulesUpdateRequest](https://apis.io/schemas/gomboc-ai/gomboc-ai-put-api-v1-rules-update-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gomboc Ai Context](https://apis.io/jsonld/gomboc-ai/gomboc-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Gomboc AI API Rules](https://apis.io/rules/gomboc-ai/gomboc-ai-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Gomboc AI Domain Security](https://apis.io/security/gomboc-ai/gomboc-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Gomboc AI Plans Pricing](https://apis.io/plans/gomboc-ai/gomboc-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.gomboc.ai/)
+- [Documentation](https://docs.gomboc.ai/)
+- [Getting started](https://www.gomboc.ai/docs/getting-started-ce/index.html)
+- [Changelog](https://www.gomboc.ai/docs/changelog/index.html)
+- [Blog](https://www.gomboc.ai/blog/index.html)
+- [Security](https://www.gomboc.ai/security/index.html)
+
+## API Evangelist rating
+
+**Kin Score 41.4** — developing · rubric 0.30.0 · scored 2026-12-03
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 15.3 |
+
+**Agent readiness 18.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gomboc-ai/](https://apis.io/providers/gomboc-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Gomboc AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gomboc-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
